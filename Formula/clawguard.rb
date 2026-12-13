@@ -1,8 +1,8 @@
 class Clawguard < Formula
   desc "Zero-dependency security scanner for AI agent infrastructure"
   homepage "https://apatheticmioz.github.io/clawguard/"
-  url "https://github.com/ApatheticMioz/clawguard/releases/download/v0.8.0/apatheticmioz-clawguard-0.8.0.tgz"
-  sha256 "efb61235b35833f2905a5695952adaf1145f0042ce17816c15f17735ce5a1b6b"
+  url "https://github.com/ApatheticMioz/clawguard/releases/download/v0.15.1/apatheticmioz-clawguard-0.15.1.tgz"
+  sha256 "7dd45930ab22f2e255372b16e10f301fd71c6bf89dc57994445a4c7f006a4a59"
   license "MIT"
   head "https://github.com/ApatheticMioz/clawguard.git", branch: "main"
 
